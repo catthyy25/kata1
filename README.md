@@ -1,3 +1,5 @@
+# Kata 1
+
 ## Objetivo de la entrega
 
 El objetivo de esta entrega es familiarizarnos con IntelliJ IDEA y el lenguaje Java: el manejo del IDE y sus atajos, el uso de repositorios Git (commits, ramas, merge), la conexión del proyecto con un repositorio remoto y el flujo de trabajo de push hacia GitHub.
